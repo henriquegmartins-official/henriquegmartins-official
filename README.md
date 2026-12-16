@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi there, I'm Henrique G. Martins 👋
 
-<!--
-**henriquegmartins-official/henriquegmartins-official** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Systems Analysis and Development** student at **UniCesumar** (Brazil)  
+💻 Turning logic into software with **C** and building strong programming foundations  
+🌎 Open to **internships**, **collaborative projects**, and **international exchange programs**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies & Tools
+- **Languages:** C
+- **Concepts:** Programming Logic, Algorithms, Data Structures
+- **Tools:** Git, GitHub, VS Code, Dev-C++
+
+---
+
+### 🎯 Current Goals
+- Build clean, well-documented projects in C
+- Contribute to open-source and academic repositories
+- Secure my first tech internship and prepare for global opportunities
+
+---
+
+### 📫 Get in Touch
+- **Email:** henriquegmartins@gmail.com
+- **LinkedIn:** [linkedin.com/in/henrique-g-martins](https://www.linkedin.com/in/henrique-g-martins/) 
+- **Instagram:** [@henriquegmartins.official](https://www.instagram.com/henriquegmartins.official/)
